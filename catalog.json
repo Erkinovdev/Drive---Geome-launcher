@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "Drive",
+      "pkg": "com.faaber.drive",
+      "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.8.apk",
+      "desc": "Лаунчер для Geely Geometry E: актуальная версия"
+    }
+  ]
+}
