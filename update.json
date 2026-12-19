@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "4.10",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.10.apk",
-  "notes": "Drive 4.10: экран «Сигналы» (диагностика поворотников)."
+  "versionCode": 35,
+  "versionName": "4.11",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.11.apk",
+  "notes": "Drive 4.11: подсветка краёв экрана по поворотникам, журнал сигналов."
 }
