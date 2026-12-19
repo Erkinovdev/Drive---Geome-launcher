@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "4.9",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.9.apk",
-  "notes": "Drive 4.9: голосовой помощник «Драйв», Задачи убраны из меню."
+  "versionCode": 34,
+  "versionName": "4.10",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.10.apk",
+  "notes": "Drive 4.10: экран «Сигналы» (диагностика поворотников)."
 }
