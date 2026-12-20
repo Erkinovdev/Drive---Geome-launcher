@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "4.12",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.12.apk",
-  "notes": "Drive 4.12: голосовой помощник убран, приложение снова лёгкое."
+  "versionCode": 37,
+  "versionName": "4.13",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.13.apk",
+  "notes": "Drive 4.13: громкость как у заводской, точнее учёт зарядки во сне."
 }
