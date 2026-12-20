@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "4.17",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.17.apk",
-  "notes": "Drive 4.17: «Свет-шоу», очередь треков в меньшем виджете."
+  "versionCode": 42,
+  "versionName": "4.18",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.18.apk",
+  "notes": "Drive 4.18: чтение рычага поворотников из системного журнала."
 }
