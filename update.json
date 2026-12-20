@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "4.15",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.15.apk",
-  "notes": "Drive 4.15: настраиваемый виджет музыки (карандаш), очередь треков."
+  "versionCode": 40,
+  "versionName": "4.16",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.16.apk",
+  "notes": "Drive 4.16: подписка на события поворотников, меньше шума в Сигналах."
 }
