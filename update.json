@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "4.13",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.13.apk",
-  "notes": "Drive 4.13: громкость как у заводской, точнее учёт зарядки во сне."
+  "versionCode": 38,
+  "versionName": "4.14",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.14.apk",
+  "notes": "Drive 4.14: «Сигналы» внутри Диагностики, полный поиск сигнала поворотников."
 }
