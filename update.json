@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.16",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.16.apk",
-  "notes": "Drive 4.16: подписка на события поворотников, меньше шума в Сигналах."
+  "versionCode": 41,
+  "versionName": "4.17",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.17.apk",
+  "notes": "Drive 4.17: «Свет-шоу», очередь треков в меньшем виджете."
 }
