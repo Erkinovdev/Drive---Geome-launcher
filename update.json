@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "4.19",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.19.apk",
-  "notes": "Drive 4.19: держатель яркости экрана, приложение «Звук мотора»."
+  "versionCode": 44,
+  "versionName": "4.20",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.20.apk",
+  "notes": "Drive 4.20: связь с iPhone (заряд, климат, шины, место) через облачный мост."
 }
