@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "4.18",
-  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.18.apk",
-  "notes": "Drive 4.18: чтение рычага поворотников из системного журнала."
+  "versionCode": 43,
+  "versionName": "4.19",
+  "apk": "https://raw.githubusercontent.com/Erkinovdev/Drive---Geome-launcher/main/Drive-4.19.apk",
+  "notes": "Drive 4.19: держатель яркости экрана, приложение «Звук мотора»."
 }
